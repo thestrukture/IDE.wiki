@@ -36,13 +36,10 @@ Test case : Send email pipeline. The variables set in the var tag need their typ
 
 		<gos>
 			...
-				<methods>
-					<method name="sendEmail" var="to,from" return="bool">
+				<method name="sendEmail" var="to,from" return="bool">
 					    go fmt.Println("Send Email -> " + to.(string) + " ->" + from.(string))
 						return true
 				</method>
-				...
-			</methods>
 			...
 		</gos>
 		... Output by GoS :  

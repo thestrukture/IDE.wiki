@@ -14,4 +14,4 @@
 
 # How to delete a project
 ![step1](https://github.com/cheikhshift/Gopher-Sauce/blob/gh-pages/docs/docs/63.png)
- 1. Right click on your project root within the tree navigation.
+ 1. Right click on your project root within the tree navigation. Click `Delete` within the context menu.

@@ -24,10 +24,6 @@ Template pipeline.
 	
 	return - The return type of the function. Ie: string,bool or a custom struct `DemoGos` 
 	var - This is a comma delimited string of the variables you wish this function to have. Say we need a function that has two parameters `param1 string, param2 string` it will be declared `param1,param2`. Before using the variable make sure its type is defined within the method. For example to log `param1` the call would be `fmt.Println(param1.(string))`
-	
-	autoface - GoS has the capability of taking methods declared within objects and look for the corresponding method name, and create a Go function to mutate the corresponding object with the matching method. This feature is enabled by default to disable it for a method and have it not converted as a method to mutate an object set the attribute to false.
-	limit - This is a comma delimited string to specify the object types this function will work with, if linked. For example to limit a function to DemoGos and myDemoObject this attribute will be set to `DemoGos,myDemoObject` 
-	object - If this method is linked to an object this specifies the local name of the object within the function. By default it is `object`
 	**InnerXml - This contains your method declarations. GoS will wrap up the inner xml data with your method attributes to create a Go func
 
 	
@@ -46,8 +42,7 @@ Test case : Send email pipeline. The variables set in the var tag need their typ
 		//Generated template method
 		func net_sendEmail(args ...interface{}) bool
 
-Now we will create a template class that will output a Bootstrap alert if an email is sent and an error if not. 
-Note the usage of the Pipe call although "from" is not an object and send email is not an object method.
+Now we will create a template class that will output a Bootstrap alert if an email is sent and an error if not.
 
 	{{ if "from" | sendEmail "to" }}
 			    {{Bootstrap_alert /{`Strong`:`Success`,`Type`:`success`, `Text` : `Email Sent`}/ }}

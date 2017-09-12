@@ -1,9 +1,6 @@
 # Web resource management
 How to manage web resources on the Strukture.
 
-# How to add new files.
-How to work with web files on the Strukture.
-
 # How to create a new file
 ![step1](https://github.com/cheikhshift/Gopher-Sauce/blob/gh-pages/docs/docs/70.png)
 1. Right click `Web Resources` within your project tree. 

@@ -1,4 +1,4 @@
-# How build template components on the Strukture.
+# How to build template components on the Strukture.
 
 ## Create a bundle
 A bundle is a group of templates. It is featured on the Strukture as an organizational tool.

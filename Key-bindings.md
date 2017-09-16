@@ -2,14 +2,14 @@
 
 ## Show terminal
 Windows and mac : 
- ctrl + i
+ ctrl + i.
 
 ## Hide/Show side menu
 Windows and mac :
- ctrl + m
+ ctrl + m.
 
 ## Save
-Windows
-ctrl + s
-Mac
-ctrl + s
+Windows :
+ctrl + s.
+Mac :
+cmd + s.

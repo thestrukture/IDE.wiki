@@ -1,0 +1,15 @@
+# List of keys to help with navigation
+
+## Show terminal
+Windows and mac : 
+ ctrl + i
+
+## Hide/Show side menu
+Windows and mac :
+ ctrl + m
+
+## Save
+Windows
+ctrl + s
+Mac
+ctrl + s

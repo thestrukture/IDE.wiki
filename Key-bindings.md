@@ -8,7 +8,9 @@ Windows and mac :
 Windows and mac :
  ctrl + m.
 
-## Save
+## Save 
+(While editor is focused.)
+
 Windows :
 ctrl + s.
 Mac :

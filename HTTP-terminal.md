@@ -1,4 +1,4 @@
-# X terminal via HTTP
+# Terminal via HTTP
 The strukture offers a low level api to run short lived commands.
 
 ## How to open
@@ -8,5 +8,5 @@ The strukture offers a low level api to run short lived commands.
 ## Commands 
 Any command available to your shell will be available to the terminal.
 
-### Custom cd command.
-`cd` (change directory) command works differently. It is used to change directories to packages within your $GOPATH. For example to switch directories to `github.com/thestrukture/IDE` the terminal command would be `$ cd github.com/thestrukture/IDE`
+## Windows
+Use to prefix `cmd /C ` to run your command within a `cmd.exe` shell.

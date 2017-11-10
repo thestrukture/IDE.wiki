@@ -8,7 +8,7 @@
 
 # Import packages to `webapp`
 ![step1](https://github.com/cheikhshift/Gopher-Sauce/blob/gh-pages/docs/docs/61.png)
-1. Scroll down to bottom of project settings. Add the path of the go package or [go-server](http://golangserver.com) gxml you wish to import.
+1. Scroll down to bottom of project settings. Add the path of the go package or [go-server](http://gophersauce.com) gxml you wish to import.
 ![step2](https://github.com/cheikhshift/Gopher-Sauce/blob/gh-pages/docs/docs/62.png)
 2. Click save to add your new package import.
 

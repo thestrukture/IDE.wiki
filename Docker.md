@@ -1,1 +1,40 @@
-In the works.
+# Pushing images
+Please use the built in terminal to tag and push images to the desired image repository.
+
+# Build strategy
+
+This section displays the docker file of each build strategy.
+
+## Fast
+Docker image is built by moving the current sources to image.
+
+	FROM ## IMAGE NAME ##
+	ENV WEBAPP /go/src/server
+	RUN mkdir -p ${WEBAPP}
+	COPY . ${WEBAPP}
+	ENV PORT=## PORT NUMBER ## 
+	WORKDIR ${WEBAPP}
+	RUN go install
+	RUN rm -rf ${WEBAPP} 
+	EXPOSE ## PORT NUMBER ## 
+	CMD server
+
+## Small
+Final Docker image will be built from `scratch`.
+
+	FROM ## IMAGE NAME ## as builder
+	ENV WEBAPP /go/src/server
+	RUN mkdir -p ${WEBAPP}
+	COPY . ${WEBAPP}
+	ENV PORT=## PORT NUMBER ## 
+	WORKDIR ${WEBAPP}
+	RUN go install
+	
+	# start from scratch
+	FROM scratch
+	# Copy our static executable
+	COPY --from=builder /go/bin/server /go/bin/server
+	ENTRYPOINT ["/go/bin/server"]
+	
+	EXPOSE ## PORT NUMBER ##
+	CMD server

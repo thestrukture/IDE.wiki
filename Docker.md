@@ -1,6 +1,10 @@
 # Pushing images
 Please use the built in terminal to tag and push images to the desired image repository.
 
+### Pushing to GCP
+
+Checkout this [guide](https://cloud.google.com/container-registry/docs/pushing-and-pulling) from Google to learn how to tag images for GCP.
+
 # Build strategy
 
 This section displays the docker file of each build strategy.
@@ -38,3 +42,4 @@ Final Docker image will be built from `scratch`.
 	
 	EXPOSE ## PORT NUMBER ##
 	CMD server
+

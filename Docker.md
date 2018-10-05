@@ -1,3 +1,6 @@
+# Base image
+Specifies the Docker image to create new layer from.
+
 # Pushing images
 Please use the built in terminal to tag and push images to the desired image repository.
 

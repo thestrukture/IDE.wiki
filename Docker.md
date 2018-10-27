@@ -40,7 +40,7 @@ Final Docker image will be built from `scratch`.
 	# start from scratch
 	FROM scratch
 	# Copy our static executable
-	COPY --from=builder /go/src/server/server /server
+	COPY --from=builder /go/src/server/server /
 	
 	
 	EXPOSE ## PORT NUMBER ##

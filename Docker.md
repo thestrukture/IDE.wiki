@@ -35,12 +35,12 @@ Final Docker image will be built from `scratch`.
 	COPY . ${WEBAPP}
 	ENV PORT=## PORT NUMBER ## 
 	WORKDIR ${WEBAPP}
-	RUN go install
+	RUN CGO_ENABLED=0 GOOS=linux go build -a -installsuffix cgo -o server .
 	
 	# start from scratch
 	FROM scratch
 	# Copy our static executable
-	COPY --from=builder /go/bin/server /server
+	COPY --from=builder /go/src/server/server /server
 	
 	
 	EXPOSE ## PORT NUMBER ##

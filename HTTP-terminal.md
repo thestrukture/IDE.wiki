@@ -1,5 +1,4 @@
-# Terminal via HTTP
-The strukture offers a low level api to run short lived commands.
+# Terminal via Websocket.
 
 ## How to open
 ![step1](https://github.com/cheikhshift/Gopher-Sauce/blob/gh-pages/docs/docs/74.png)
